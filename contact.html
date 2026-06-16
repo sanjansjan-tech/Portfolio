@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Sanjan S | Portfolio</title>
+  <meta name="description" content="Get in touch with Sanjan S — AI & ML Engineer and Full Stack Developer. Reach out for collaborations, freelance, or opportunities.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- FULLSCREEN Video Background -->
+  <div class="fullscreen-video-bg contact-bg">
+    <video autoplay loop muted playsinline preload="auto">
+      <source src="Homepage_animation_3D_character_202606161210.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Ambient Background -->
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Sanjan S</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <main>
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label"><span class="dot"></span> Get In Touch</div>
+          <h1 class="section-title">Let's <span class="gradient-text">Connect</span></h1>
+          <p class="section-subtitle">Have a project idea, collaboration opportunity, or just want to say hello? I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Left: Info -->
+          <div class="contact-info reveal-left">
+            <h2 class="contact-info-title">Let's build something <span class="gradient-text">amazing</span> together.</h2>
+            <p class="contact-info-desc">
+              I'm always open to discussing new projects, creative ideas, 
+              or opportunities to be part of your vision. Feel free to reach out through the form or any of the channels below.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:sanjansjan@gmail.com" class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-envelope" style="color: var(--accent-blue);"></i>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Email</p>
+                  <p class="contact-detail-value">sanjansjan@gmail.com</p>
+                </div>
+              </a>
+
+              <a href="tel:+918197683394" class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-phone" style="color: var(--accent-cyan);"></i>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Phone</p>
+                  <p class="contact-detail-value">+91 8197683394</p>
+                </div>
+              </a>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-location-dot" style="color: var(--accent-violet);"></i>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Location</p>
+                  <p class="contact-detail-value">Bangalore, India</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/sanjansjan-tech" target="_blank" class="btn-icon" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/sanjan-s-079877393" target="_blank" class="btn-icon" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:sanjansjan@gmail.com" class="btn-icon" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="contact-form-card reveal-right">
+            <form id="contactForm" action="https://formsubmit.co/ajax/sanjansjan@gmail.com" method="POST">
+              <!-- FormSubmit configuration options -->
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_honey" style="display: none;">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="_subject" class="form-input" placeholder="Project Collaboration">
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project or idea..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <i class="fas fa-paper-plane"></i>
+                <span>Send Message</span>
+              </button>
+
+              <div id="formStatus" class="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-text">© 2026 Sanjan S. Crafted with <span class="heart">♥</span> and code.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

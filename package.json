@@ -1,0 +1,18 @@
+{
+  "name": "sanjan-s-portfolio",
+  "version": "1.0.0",
+  "description": "Premium 3D Video Portfolio Website for Sanjan S",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=8888",
+    "start": "npx live-server --port=8888"
+  },
+  "keywords": [
+    "portfolio",
+    "static",
+    "3d",
+    "html5"
+  ],
+  "author": "Sanjan S",
+  "license": "ISC"
+}
